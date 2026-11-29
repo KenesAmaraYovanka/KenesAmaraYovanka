@@ -17,13 +17,16 @@ Game Design, Database SQL & UI/UX Design
 ```
 
 Tools I'm Practicing 
-![VS Code](https://shields.io)
-![Figma](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![SQL](https://shields.io)
-![Blender](https://shields.io)
+<h3>Tech Stack & Tools</h3>
+<p align="left">
+  <img src="https://jsdelivr.net" width="40" height="40" alt="VS Code" />
+  <img src="https://jsdelivr.net" width="40" height="40" alt="Figma" />
+  <img src="https://jsdelivr.net" width="40" height="40" alt="HTML5" />
+  <img src="https://jsdelivr.net" width="40" height="40" alt="CSS3" />
+  <img src="https://jsdelivr.net" width="40" height="40" alt="JavaScript" />
+  <img src="https://jsdelivr.net" width="40" height="40" alt="SQL" />
+  <img src="https://jsdelivr.net" width="40" height="40" alt="Blender" />
+</p>
 
 <h3 align="center">💌 Let's Connect!</h3>
 
