@@ -8,7 +8,7 @@
  
 ```
 Name      : Vanka
-Like to do: Game design, data enthusiast & UI/UX
+Like to do: Game design, data enthusiast & UI/UX Design
 ```
 
 <h3>Currently learning</h3>
@@ -20,6 +20,8 @@ Game Design, Database SQL & UI/UX Design
 <h3>Tools I'm Practicing</h3>
 
 [![My Skills](https://skillicons.dev/icons?i=js,vscode,html,css,blender,py,mysql,figma)](https://skillicons.dev)
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31bysl2l5xoshkkgwnoulrvkhfny&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31bysl2l5xoshkkgwnoulrvkhfny&redirect=true)
 
 <h3 align="center">💌 Let's Connect!</h3>
 
