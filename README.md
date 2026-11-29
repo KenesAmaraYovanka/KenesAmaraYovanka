@@ -2,11 +2,8 @@
 
 <img width="2240" height="1580" alt="1130461" src="https://github.com/user-attachments/assets/b534f945-d3d7-44ef-bd3b-f8c3cd87b509"
 alt="image-rendering: pixelated;" />
-
 <br/><br/>
-
 </div>
-
 🎀 About Me
  
 ```
@@ -15,20 +12,26 @@ alt="image-rendering: pixelated;" />
 🌷 Motto     : Building useful things for eachother
 ```
 
-🍓 Tech Stack
-<div align="center">
-
-Show Image Show Image Show Image Show Image Show Image
-
 </div>
 🌸 GitHub Stats
 <div align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=kenesamarayovanka&show_icons=true&hide_border=true&bg_color=ffe3f1&title_color=ff4f9a&icon_color=ff8fc7&text_color=9c4a73" /> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kenesamarayovanka&layout=compact&hide_border=true&bg_color=ffe3f1&title_color=ff4f9a&text_color=9c4a73" /> <br/> <img src="https://github-readme-streak-stats.herokuapp.com/?user=kenesamarayovanka&hide_border=true&background=ffe3f1&ring=ff8fc7&fire=ff4f9a&currStreakLabel=ff4f9a&sideLabels=ff6fae&currStreakNum=9c4a73&sideNums=9c4a73&dates=c0719a" /> </div>
 
-💌 Let's Connect
-<div align="center">
+<h3 align="center">💌 Let's Connect!</h3>
 
-Show Image Show Image Show Image
+<p align="center">
+  <a href="https://linkedin.com" target="_blank">
+    <img src="https://shields.io" alt="LinkedIn"/>
+  </a>
+  <a href="https://instagram.com" target="_blank">
+    <img src="https://shields.io" alt="Instagram"/>
+  </a>
+  <a href="https://medium.com" target="_blank">
+    <img src="https://shields.io" alt="Medium"/>
+  </a>
+  <a href="mailto:emailkamu@gmail.com">
+    <img src="https://shields.io" alt="Gmail"/>
+  </a>
+</p>
 
 <br/>
 
-"Code with love, ship with joy." 🌸🐾
