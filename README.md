@@ -6,9 +6,9 @@
 🎀 About Me
  
 ```
-🌸 Name      : Vanka
-🍓 Like to do: Game design, data enthusiast & UI/UX
-🌷 Motto     : Building useful things for eachother
+Name      : Vanka
+Like to do: Game design, data enthusiast & UI/UX
+Motto     : Building useful things for eachother
 ```
 
 Currently learning
@@ -17,12 +17,13 @@ Game Design, Database SQL & UI/UX Design
 ```
 
 Tools I'm Practicing 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="Assets/profile/toolbox-mobile.svg" />
-    <img src="Assets/profile/toolbox-footer.svg" width="850" alt="Animated logos: HTML, CSS, Javasript, Figma, GitHub, Vscode, Blender, SQL and Python." />
-  </picture>
-</p>
+![VS Code](https://shields.io)
+![Figma](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![SQL](https://shields.io)
+![Blender](https://shields.io)
 
 <h3 align="center">💌 Let's Connect!</h3>
 
