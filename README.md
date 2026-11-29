@@ -9,7 +9,6 @@
 ```
 Name      : Vanka
 Like to do: Game design, data enthusiast & UI/UX
-Motto     : Building useful things for eachother
 ```
 
 <h3>Currently learning</h3>
@@ -19,24 +18,14 @@ Game Design, Database SQL & UI/UX Design
 ```
 
 <h3>Tools I'm Practicing</h3>
-<p align="left">
-  <img src="https://jsdelivr.net" width="40" height="40" alt="VS Code" />
-  <img src="https://jsdelivr.net" width="40" height="40" alt="Figma" />
-  <img src="https://jsdelivr.net" width="40" height="40" alt="HTML5" />
-  <img src="https://jsdelivr.net" width="40" height="40" alt="CSS3" />
-  <img src="https://jsdelivr.net" width="40" height="40" alt="JavaScript" />
-  <img src="https://jsdelivr.net" width="40" height="40" alt="SQL" />
-  <img src="https://jsdelivr.net" width="40" height="40" alt="Blender" />
-</p>
+
+[![My Skills](https://skillicons.dev/icons?i=js,vscode,html,css,blender,py,sql,figma)](https://skillicons.dev)
 
 <h3 align="center">💌 Let's Connect!</h3>
 
 <p align="center">
-  <a href="www.linkedin.com/in/kenes-amara-yovanka-41756842b" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.instagram.com/gommyshn?utm_source=ig_web_button_share_sheet&evlk=ZDNlZDc0MzIxNw==" target="_blank">
-    <img src="https://shields.io" alt="Instagram"/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=discord,linkedn,instagram" />
   </a>
 </p>
 
