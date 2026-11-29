@@ -21,7 +21,7 @@ Game Design, Database SQL & UI/UX Design
 
 [![My Skills](https://skillicons.dev/icons?i=js,vscode,html,css,blender,py,mysql,figma)](https://skillicons.dev)
 
-<h3 align="center">💌 Let's Connect!</h3>
+<h3>align="center">💌 Let's Connect!</h3>
 
 <div> 
  <p align="center">
