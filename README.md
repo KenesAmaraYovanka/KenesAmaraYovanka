@@ -1,7 +1,6 @@
 
-<img width="2240" height="1580" alt="1130461" src="<img width="500" height="636" alt="download" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NnZkOTNpbm5tMDJmOXluNXNxMGZjbmhzMnUwN3R1Y3N4aG5yaG42aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7lsw8RenVcjCM/giphy.gif" />
-"
-alt="image-rendering: pixelated;" />
+<img width="500" height="636" alt="download" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NnZkOTNpbm5tMDJmOXluNXNxMGZjbmhzMnUwN3R1Y3N4aG5yaG42aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7lsw8RenVcjCM/giphy.gif" />
+
 <br/><br/>
 
 ![Hi, I'm Vanka](https://readmes.pages.dev/text/say/Hi%2C%20I'm%20Vanka/wave/rainbow/sparkles)
