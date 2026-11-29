@@ -4,7 +4,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=220&section=header&text=Hai%2C%20aku%20Vanka!%20%F0%9F%8C%B8&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20cute%20things%20with%20code%20%F0%9F%92%97&descAlignY=58&descSize=18" width="100%"/>
   
 <!-- Typing animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=480&lines=%E2%9C%A8+Product-minded+developer;%F0%9F%8C%B7+Building+useful+things;%F0%9F%8D%93+Learning+in+public;%F0%9F%92%96+Coding+with+a+cup+of+boba" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=ff69b4&center=true&vCenter=true&width=480&lines=%E2%9C%A8+InformationTechnologyStudent;%F0%9F%8C%B7+Building+useful+things;%F0%9F%92%96+finding+selfhood+in+every+frame" alt="Typing SVG" />
 
 <br/>
 
@@ -20,13 +20,13 @@
 ```
 🌸 Nama      : Vanka
 🍓 Suka      : Game design, data enthusiast & UI/UX
-🧋 Fuel      : Boba & lagu-lagu lucu
 🌷 Motto     : Building useful things for eachother
 ```
  
 Tech Stack
  
 <div align="center">
+  
 ![HTML](https://img.shields.io/badge/HTML5-ff69b4?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-ffb6c1?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ff85c0?style=for-the-badge&logo=javascript&logoColor=white)
@@ -49,6 +49,7 @@ GitHub Stats
 💌 Let's Connect
  
 <div align="center">
+  
 ![Email](https://img.shields.io/badge/Email-ff69b4?style=for-the-badge&logo=gmail&logoColor=white)
 ![Instagram](https://img.shields.io/badge/Instagram-ff85c0?style=for-the-badge&logo=instagram&logoColor=white)
 ![LinkedIn](https://img.shields.io/badge/LinkedIn-ffb6c1?style=for-the-badge&logo=linkedin&logoColor=white)
