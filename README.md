@@ -1,5 +1,42 @@
 ## Learning log
 
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=ffc2e2&height=220&section=header&text=Hai%2C%20aku%20Vanka!%20%F0%9F%8C%B8&fontSize=45&fontColor=ff4f9a&animation=fadeIn&fontAlignY=38&desc=Building%20cute%20things%20with%20code%20%F0%9F%92%97&descAlignY=58&descSize=18&descColor=ff6fae" width="100%"/> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF8FC7&center=true&vCenter=true&width=520&lines=%E2%9C%A8+Information+Technology+Student;%F0%9F%90%B1+Cat+lover+%26+code+lover;%F0%9F%8C%B7+Learning+in+public;%F0%9F%8D%93+Powered+by+boba+%26+strawberry+milk" alt="Typing SVG" />
+
+<br/><br/>
+
+<img src="https://cataas.com/cat/gif?width=220" width="220" alt="cute cat" /> <br/>
+
+ฅ^•ﻌ•^ฅ   meow~ selamat datang di profilku!   ฅ^•ﻌ•^ฅ
+
+<br/>
+
+Show Image Show Image
+
+</div>
+🎀 About Me
+🌸 Nama     : Vanka
+🎓 Status   : Information Technology Student
+🐱 Favorit  : Kucing, pink, & hal-hal lucu
+🧋 Fuel     : Boba & strawberry milk
+🌷 Motto    : Building useful things, learning in public
+🍓 Tech Stack
+<div align="center">
+
+Show Image Show Image Show Image Show Image Show Image
+
+</div>
+🌸 GitHub Stats
+<div align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=kenesamarayovanka&show_icons=true&hide_border=true&bg_color=ffe3f1&title_color=ff4f9a&icon_color=ff8fc7&text_color=9c4a73" /> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kenesamarayovanka&layout=compact&hide_border=true&bg_color=ffe3f1&title_color=ff4f9a&text_color=9c4a73" /> <br/> <img src="https://github-readme-streak-stats.herokuapp.com/?user=kenesamarayovanka&hide_border=true&background=ffe3f1&ring=ff8fc7&fire=ff4f9a&currStreakLabel=ff4f9a&sideLabels=ff6fae&currStreakNum=9c4a73&sideNums=9c4a73&dates=c0719a" /> </div>
+💌 Let's Connect
+<div align="center">
+
+Show Image Show Image Show Image
+
+<br/>
+
+"Code with love, ship with joy." 🌸🐾
+
+</div> <img src="https://capsule-render.vercel.app/api?type=waving&color=ffc2e2&height=120&section=footer" width="100%"/>
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=220&section=header&text=Hai%2C%20aku%20Vanka!%20%F0%9F%8C%B8&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20cute%20things%20with%20code%20%F0%9F%92%97&descAlignY=58&descSize=18" width="100%"/>
   
@@ -57,8 +94,6 @@ GitHub Stats
 ![LinkedIn](https://img.shields.io/badge/LinkedIn-ffb6c1?style=for-the-badge&logo=linkedin&logoColor=white)
  
 <br/><br/>
- 
-> *"Code with love, ship with joy."* 🌸
  
 </div>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=120&section=footer" width="100%"/>
