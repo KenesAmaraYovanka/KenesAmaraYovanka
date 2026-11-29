@@ -16,7 +16,7 @@
 
 ## Tools I’m practicing
 
-> (https://skillicons.dev/icons?i=mysql,html,css,js,python,blender,figma)](https://skillicons.dev)
+> [![My Skills](https://skillicons.dev/icons?i=mysql,html,css,js,python,blender,figma)](https://skillicons.dev)
 
 ## Projects in progress
 
