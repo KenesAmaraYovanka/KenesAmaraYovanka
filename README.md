@@ -3,6 +3,7 @@
 ![Hi, I'm Vanka](https://readmes.pages.dev/text/say/Hi%2C%20I'm%20Vanka/wave/rainbow/sparkles)
 
 </div>
+
 <h3>About Me</h3>
  
 ```
@@ -12,6 +13,7 @@ Motto     : Building useful things for eachother
 ```
 
 <h3>Currently learning</h3>
+
 ```
 Game Design, Database SQL & UI/UX Design
 ```
