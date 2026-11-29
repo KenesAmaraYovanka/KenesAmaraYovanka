@@ -8,7 +8,7 @@
 
 ## Currently learning
 
-> Building useful things and learning in public.
+> Game Design, UI/UX, DATABASE SQL 
 
 **Learning next**
 
@@ -16,7 +16,7 @@
 
 ## Tools I’m practicing
 
-No public language data yet — building the first project in the open.
+> (https://skillicons.dev/icons?i=mysql,html,css,js,python,blender,figma)](https://skillicons.dev)
 
 ## Projects in progress
 
