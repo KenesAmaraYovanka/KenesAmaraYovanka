@@ -7,8 +7,7 @@
 <h3>About Me</h3>
  
 ```
-Name      : Vanka
-Like to do: Game design, data enthusiast & UI/UX Design
+Like to do Game design, data enthusiast & UI/UX Design
 ```
 
 <h3>Currently learning</h3>
