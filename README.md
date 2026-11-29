@@ -1,5 +1,6 @@
 
-<img width="2240" height="1580" alt="1130461" src="https://www.instagram.com/gommyshn?utm_source=ig_web_button_share_sheet&evlk=ZDNlZDc0MzIxNw=="
+<img width="2240" height="1580" alt="1130461" src="<img width="500" height="636" alt="download" src="https://github.com/user-attachments/assets/8dcb4e30-d0ed-4efd-8f25-235e363ce52b" />
+"
 alt="image-rendering: pixelated;" />
 <br/><br/>
 
