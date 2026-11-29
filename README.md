@@ -4,15 +4,11 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kenesamarayovanka"><img src="https://www.gitskins.com/api/section/hero?username=kenesamarayovanka&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F339596012%3Fv%3D4" alt="kenesamarayovanka hero visual" /></a>
 </p>
 
-**vanka** · Product-minded developer
+**vanka** · Product-Information Technology student
 
 ## Currently learning
 
 > Game Design, UI/UX, DATABASE SQL 
-
-**Learning next**
-
-👥 **0** followers · **0** following
 
 ## Tools I’m practicing
 
@@ -21,12 +17,6 @@
 ## Projects in progress
 
 Public projects are being indexed.
-
-## Progress so far
-
-- **Current streak:** 0 days
-- **Longest streak:** 1 days
-- **Active days:** 1 days
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=kenesamarayovanka&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F339596012%3Fv%3D4" alt="kenesamarayovanka stats visual" />
