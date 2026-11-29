@@ -4,7 +4,8 @@
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=ffc2e2&height=160&section=header&text=Hai%2C%20aku%20Vanka!%20%F0%9F%8C%B8&fontSize=42&fontColor=ff4f9a&fontAlignY=40&desc=Building%20cute%20things%20with%20code%20%F0%9F%92%97&descAlignY=65&descSize=16&descColor=ff6fae" width="100%" alt="header" /> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF8FC7&center=true&vCenter=true&width=520&lines=%E2%9C%A8+Information+Technology+Student;%F0%9F%90%B1+Cat+lover+%26+code+lover;%F0%9F%8C%B7+Learning+in+public;%F0%9F%8D%93+Powered+by+boba+%26+strawberry+milk" alt="Typing SVG" />
+<img src="<img width="2240" height="1580" alt="1130461" src="https://github.com/user-attachments/assets/b534f945-d3d7-44ef-bd3b-f8c3cd87b509"
+alt="image-rendering: pixelated;" />
 
 <br/><br/>
 
