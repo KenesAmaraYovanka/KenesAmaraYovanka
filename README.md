@@ -18,8 +18,8 @@
 🎀 About Me
  
 ```
-🌸 Nama      : Vanka
-🍓 Suka      : Game design, data enthusiast & UI/UX
+🌸 Name      : Vanka
+🍓 Like to do: Game design, data enthusiast & UI/UX
 🌷 Motto     : Building useful things for eachother
 ```
  
@@ -41,7 +41,9 @@ GitHub Stats
 <div align="center">
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=kenesamarayovanka&show_icons=true&hide_border=true&bg_color=fff0f6&title_color=ff3d9a&icon_color=ff69b4&text_color=7a3b5e" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kenesamarayovanka&layout=compact&hide_border=true&bg_color=fff0f6&title_color=ff3d9a&text_color=7a3b5e" />
-<br/>
+
+  <br/>
+  
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=kenesamarayovanka&hide_border=true&background=fff0f6&ring=ff69b4&fire=ff3d9a&currStreakLabel=ff3d9a&sideLabels=ff69b4&currStreakNum=7a3b5e&sideNums=7a3b5e&dates=b05a86" />
   
 </div>
