@@ -4,8 +4,6 @@
 
 **vanka** · Technology Information student
 
-</div>
-
 <h3>About Me</h3>
  
 ```
