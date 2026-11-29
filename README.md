@@ -37,17 +37,11 @@ Tools I'm Practicing
 <h3 align="center">💌 Let's Connect!</h3>
 
 <p align="center">
-  <a href="https://linkedin.com" target="_blank">
+  <a href="www.linkedin.com/in/kenes-amara-yovanka-41756842b" target="_blank">
     <img src="https://shields.io" alt="LinkedIn"/>
   </a>
-  <a href="https://instagram.com" target="_blank">
+  <a href="https://www.instagram.com/gommyshn?utm_source=ig_web_button_share_sheet&evlk=ZDNlZDc0MzIxNw==" target="_blank">
     <img src="https://shields.io" alt="Instagram"/>
-  </a>
-  <a href="https://medium.com" target="_blank">
-    <img src="https://shields.io" alt="Medium"/>
-  </a>
-  <a href="mailto:emailkamu@gmail.com">
-    <img src="https://shields.io" alt="Gmail"/>
   </a>
 </p>
 
