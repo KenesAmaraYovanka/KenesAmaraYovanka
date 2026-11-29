@@ -1,10 +1,65 @@
 ## Learning log
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kenesamarayovanka"><img src="https://www.gitskins.com/api/section/hero?username=kenesamarayovanka&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F339596012%3Fv%3D4" alt="kenesamarayovanka hero visual" /></a>
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=220&section=header&text=Hai%2C%20aku%20Vanka!%20%F0%9F%8C%B8&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20cute%20things%20with%20code%20%F0%9F%92%97&descAlignY=58&descSize=18" width="100%"/>
+  
+<!-- Typing animation -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=480&lines=%E2%9C%A8+Product-minded+developer;%F0%9F%8C%B7+Building+useful+things;%F0%9F%8D%93+Learning+in+public;%F0%9F%92%96+Coding+with+a+cup+of+boba" alt="Typing SVG" />
 
-**vanka** · Product-Information Technology student
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=kenesamarayovanka&label=Visitors&color=ff69b4&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/kenesamarayovanka?style=for-the-badge&color=ffb6c1&labelColor=ff69b4&logo=github&logoColor=white)
+ 
+</div>
+
+**vanka** · Information Technology student
+
+🎀 About Me
+ 
+```
+🌸 Nama      : Vanka
+🍓 Suka      : Game design, data enthusiast & UI/UX
+🧋 Fuel      : Boba & lagu-lagu lucu
+🌷 Motto     : Building useful things for eachother
+```
+ 
+Tech Stack
+ 
+<div align="center">
+![HTML](https://img.shields.io/badge/HTML5-ff69b4?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-ffb6c1?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ff85c0?style=for-the-badge&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-f783ac?style=for-the-badge&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-ffa8d5?style=for-the-badge&logo=react&logoColor=white)
+![Git](https://img.shields.io/badge/Git-ff69b4?style=for-the-badge&logo=git&logoColor=white)
+ 
+</div>
+
+GitHub Stats
+ 
+<div align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=kenesamarayovanka&show_icons=true&hide_border=true&bg_color=fff0f6&title_color=ff3d9a&icon_color=ff69b4&text_color=7a3b5e" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kenesamarayovanka&layout=compact&hide_border=true&bg_color=fff0f6&title_color=ff3d9a&text_color=7a3b5e" />
+<br/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=kenesamarayovanka&hide_border=true&background=fff0f6&ring=ff69b4&fire=ff3d9a&currStreakLabel=ff3d9a&sideLabels=ff69b4&currStreakNum=7a3b5e&sideNums=7a3b5e&dates=b05a86" />
+  
+</div>
+
+💌 Let's Connect
+ 
+<div align="center">
+![Email](https://img.shields.io/badge/Email-ff69b4?style=for-the-badge&logo=gmail&logoColor=white)
+![Instagram](https://img.shields.io/badge/Instagram-ff85c0?style=for-the-badge&logo=instagram&logoColor=white)
+![LinkedIn](https://img.shields.io/badge/LinkedIn-ffb6c1?style=for-the-badge&logo=linkedin&logoColor=white)
+ 
+<br/><br/>
+ 
+> *"Code with love, ship with joy."* 🌸
+ 
+</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=120&section=footer" width="100%"/>
+ 
 
 ## Currently learning
 
@@ -22,11 +77,6 @@ Public projects are being indexed.
   <img src="https://www.gitskins.com/api/section/stats?username=kenesamarayovanka&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F339596012%3Fv%3D4" alt="kenesamarayovanka stats visual" />
 </p>
 
-## Learning streak
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=kenesamarayovanka&theme=zen" alt="kenesamarayovanka contribution activity" />
-</p>
 
 ## Say hello
 
