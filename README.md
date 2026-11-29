@@ -3,7 +3,7 @@
 ![Hi, I'm Vanka](https://readmes.pages.dev/text/say/Hi%2C%20I'm%20Vanka/wave/rainbow/sparkles)
 
 </div>
-🎀 About Me
+<h3>About Me</h3>
  
 ```
 Name      : Vanka
@@ -11,13 +11,12 @@ Like to do: Game design, data enthusiast & UI/UX
 Motto     : Building useful things for eachother
 ```
 
-Currently learning
+<h3>Currently learning</h3>
 ```
 Game Design, Database SQL & UI/UX Design
 ```
 
-Tools I'm Practicing 
-<h3>Tech Stack & Tools</h3>
+<h3>Tools I'm Practicing</h3>
 <p align="left">
   <img src="https://jsdelivr.net" width="40" height="40" alt="VS Code" />
   <img src="https://jsdelivr.net" width="40" height="40" alt="Figma" />
