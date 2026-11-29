@@ -1,6 +1,7 @@
 <img width="1500" height="400" alt="download" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NnZkOTNpbm5tMDJmOXluNXNxMGZjbmhzMnUwN3R1Y3N4aG5yaG42aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7lsw8RenVcjCM/giphy.gif" />
 
 ![Hi, I'm Vanka](https://readmes.pages.dev/text/say/Hi%2C%20I'm%20Vanka/wave/rainbow/sparkles)
+**vanka** · Product-minded developer
 
 </div>
 
