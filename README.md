@@ -19,13 +19,13 @@ Game Design, Database SQL & UI/UX Design
 
 <h3>Tools I'm Practicing</h3>
 
-[![My Skills](https://skillicons.dev/icons?i=js,vscode,html,css,blender,py,sql,figma)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,vscode,html,css,blender,py,mysql,figma)](https://skillicons.dev)
 
 <h3 align="center">💌 Let's Connect!</h3>
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=discord,linkedn,instagram" />
+    <img src="https://skillicons.dev/icons?i=discord,linkedin,instagram" />
   </a>
 </p>
 
