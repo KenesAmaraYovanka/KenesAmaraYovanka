@@ -20,7 +20,13 @@ Game Design, Database SQL & UI/UX Design
 
 [![My Skills](https://skillicons.dev/icons?i=js,vscode,html,css,blender,py,mysql,figma)](https://skillicons.dev)
 
-<h3 align="center">💌 Let's Connect!</h3>
+<img
+  src width="256" height="256" alt="Love Letter" src="https://github.com/user-attachments/assets/a8fbf688-897e-4db9-85c5-adebcc577eb7" />
+ />
+ 
+<h3 align="center"><img
+  src width="256" height="256" alt="Love Letter" src="https://github.com/user-attachments/assets/a8fbf688-897e-4db9-85c5-adebcc577eb7" />
+ />Let's Connect!</h3>
 
 <div> 
  <p align="center">
