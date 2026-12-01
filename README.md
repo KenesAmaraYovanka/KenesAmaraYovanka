@@ -23,8 +23,8 @@ Game Design, Database SQL & UI/UX Design
 <h3 align="center">
  <img
   src="https://github.com/user-attachments/assets/a8fbf688-897e-4db9-85c5-adebcc577eb7"
-  width="256"
-  height="256" 
+  width="25"
+  height="25" 
   alt="Love Letter"/>
  Let's Connect!
 </h3>
