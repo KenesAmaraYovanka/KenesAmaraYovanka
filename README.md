@@ -18,7 +18,7 @@ Game Design, Database SQL & UI/UX Design
 
 <h3>Tools I'm Practicing</h3>
 
-[![My Skills](https://skillicons.dev/icons?i=js,vscode,html,css,blender,py,mysql,figma,css)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,vscode,html,css,blender,py,mysql,figma)](https://skillicons.dev)
 
 <h3 align="center">
  <img
